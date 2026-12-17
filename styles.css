@@ -194,8 +194,12 @@ html.js.ready .wd>span{transform:none}
 .pale{filter:saturate(1.15) contrast(1.05)}
 .chip-f{position:absolute;z-index:3;display:inline-flex;gap:6px;align-items:baseline;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.6);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font-size:.82rem;font-weight:500;color:var(--ink);box-shadow:0 12px 30px -12px rgba(23,52,107,.45);animation:bob 5s ease-in-out infinite;white-space:nowrap}
 .chip-f b{font:800 1rem var(--f-d);color:var(--navy)}
-.cf1{left:2%;top:8%}.cf2{right:0;top:38%;animation-delay:-1.6s}.cf3{left:6%;bottom:12%;animation-delay:-3.1s}
+.cf1{left:2%;top:8%}.cf2{right:0;top:38%;animation-delay:-1.6s}.cf3{left:4%;top:27%;animation-delay:-3.1s}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+/* Cuerno de la abundancia (portada): el contenedor hace el revelado, el SVG flota */
+.horn{position:absolute;z-index:3;left:-4%;bottom:-6px;width:min(88%,340px);pointer-events:none}
+.horn::before{content:'';position:absolute;z-index:-1;inset:-6% -4% -8% 6%;background:radial-gradient(closest-side,rgba(251,247,238,.88),rgba(251,247,238,.55) 58%,rgba(251,247,238,0))}
+.horn svg{display:block;width:100%;height:auto;overflow:visible;animation:bob 7s ease-in-out infinite;animation-delay:-2s}
 .seal{position:absolute;z-index:4;right:2px;bottom:-6px;width:96px;height:96px;border-radius:50%;background:var(--deep);display:grid;place-items:center;text-decoration:none;box-shadow:var(--sh)}
 .seal svg{width:100%;height:100%}
 .seal text{font:500 8.4px var(--f-m);fill:#fff;letter-spacing:.06em}
@@ -525,6 +529,8 @@ html.js details.is-open .ans{grid-template-rows:1fr}
   .colC{display:block}
   .wall{height:clamp(440px,60svh,560px)}
   .seal{width:120px;height:120px;right:6px;bottom:-14px}
+  .horn{width:min(64%,440px);left:-2%}
+  .cf3{left:auto;right:4%;top:64%}
   .ring-stage{height:520px;--cw:168px;--ch:300px}
   .tri{--w:26vw;--h:34vh;--gap:3vw;--rad:22px}
   .split{grid-template-columns:1fr 1fr}
@@ -548,6 +554,7 @@ html.js details.is-open .ans{grid-template-rows:1fr}
   .hero-txt{grid-column:1/7}
   .hero-wall{grid-column:7/13}
   .wall{height:min(84svh,740px)}
+  .horn{width:min(86%,540px);left:-10%;bottom:-2px}
   .tri{--w:18vw;--h:38vh}
   .paq-grid{grid-template-columns:5fr 7fr;gap:60px;align-items:start}
   .paq-vis{position:sticky;top:110px}
